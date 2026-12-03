@@ -4,7 +4,7 @@ Docs-as-config for thecod3x daily automation. **Interim primary runtime:** Proje
 
 Load together with `editorial-constitution.md` and `weekly-crypto-monitor.md` (AUTO-INCLUDE / EVALUATE / SKIP thresholds remain authoritative for significance).
 
-## Runtime (Phase 1)
+## Runtime
 
 | Setting | Value |
 |---------|-------|
@@ -12,7 +12,7 @@ Load together with `editorial-constitution.md` and `weekly-crypto-monitor.md` (A
 | **Agent project (future hosted)** | `agents/treatise-daily/` (`@grok/agent-sdk@0.6.0`) |
 | **Hosted cron (when deployed)** | `0 14 * * *` UTC (`bot/schedules/daily.ts`) |
 | **Model tiers** | Haiku ingest/triage; Sonnet draft; Opus challenge/arbiter (cloud worker approximates with Cursor models) |
-| **Section rotation** | SEC → CFTC → OFAC |
+| **Section rotation** | Phase 2 (active 2026-12-03): ranked across SEC, CFTC, OFAC, Treasury family incl. FinCEN, other live federal pages, state backlog, and prune — see `daily-cloud-run.md` |
 
 ---
 
@@ -74,13 +74,15 @@ Human-gate UX (interactive with the **Project coordinator**, not silent GitHub-o
 
 Do not loosen human-all unilaterally. As accuracy warrants, the coordinator may later prompt Gregory to loosen (e.g., allowlist auto-merge for verified Index bullets).
 
-## First daily sections (rotation priority)
+## Section priority (Phase 1 order retained as tie-break)
 
 1. SEC  
 2. CFTC  
 3. OFAC  
-4. Then Treasury family (after related federal expansion PRs merge)  
-5. Then consumer / banking pages  
+4. Treasury family incl. FinCEN (Phase 2, active)  
+5. Consumer / banking and other live pages as ingest hits warrant (Phase 2)  
+6. State backlog and prune compete for the day's slot (Phase 2)  
+7. Loosen-gating prompt to Gregory about every 4 weeks; `merge_autonomy` stays `human-all` until he says otherwise  
 
 ## Priority agencies (checked first)
 

@@ -10,7 +10,7 @@ Playbook: **`.automation/daily-cloud-run.md`**
 
 ```
 coordinator spawns cloud worker (~14:00 UTC or when convenient)
-  → scoop SEC/CFTC/OFAC candidates
+  → scoop candidates (Phase 2 scope)
   → ingest / rank → draft → cite-verify → challenge/arbiter
   → open ONE PR / day (or clean no-op)
   → Project coordinator yes/no → merge on yes
