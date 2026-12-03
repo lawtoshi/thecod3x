@@ -18,7 +18,7 @@ Suggested spawn prompt:
 
 ```text
 Run today’s thecod3x treatise cycle using .automation/daily-cloud-run.md.
-Phase 1 sections only: SEC → CFTC → OFAC.
+Phase 2 scope (see "Phase 2 ranking scope" below).
 Human-all: open at most one substantive PR, or report a clean no-op with reasons.
 Do not merge. Do not deploy Agent SDK.
 ```
@@ -26,7 +26,7 @@ Do not merge. Do not deploy Agent SDK.
 ## Worker steps (serial)
 
 1. **Checkout `main`** and confirm no open `update/*-YYYY-MM-DD` PR already exists for today (≤1 substantive treatise PR/day).
-2. **Scoop** Phase 1 sources (reuse deterministic helpers when possible):
+2. **Scoop** sources (the helper is still named `scoopPhase1`; it is a broad Federal Register + SEC/CFTC feed scoop — reuse deterministic helpers when possible):
 
    ```bash
    cd agents/treatise-daily
@@ -36,8 +36,10 @@ Do not merge. Do not deploy Agent SDK.
    console.log(formatCandidatesMarkdown(s));'
    ```
 
+   The helper tags every non-SEC/CFTC hit `[OFAC]`. Re-tag each item to its real owner page (e.g. FinCEN → `fedreg/fincen.md`) when ranking. For Phase 2 also check the agencies and state backlog listed below.
+
    Write the ledger to `.automation/reports/candidates-YYYY-MM-DD.md` (branch only if shipping a PR).
-3. **Rank** with AUTO-INCLUDE / EVALUATE / SKIP from `weekly-crypto-monitor.md`. Prefer SEC → CFTC → OFAC. Quiet days → **stop** with a short no-op note (no empty PR).
+3. **Rank** with AUTO-INCLUDE / EVALUATE / SKIP from `weekly-crypto-monitor.md`. Apply the Phase 2 ranking scope below. Quiet days → **stop** with a short no-op note (no empty PR).
 4. **Draft** only the day’s winner (~15 min review package). Match house style; primary sources only; attribution line:
 
    `This update created by bots on [DATE] and approved by a human on [DATE].`
@@ -48,6 +50,20 @@ Do not merge. Do not deploy Agent SDK.
    - Body: What → Why highest priority → Primary sources → Challenge/arbiter → Risks/ambiguities
    - Include automation artifacts under `.automation/reports|decisions|proposals/` when useful
 8. **Hand off** to coordinator with PR URL or clean no-op reasons. Never merge.
+
+## Phase 2 ranking scope (active 2026-12-03)
+
+Phase 1 (SEC → CFTC → OFAC rotation) is complete. One winner/day still; ranking now draws from all of:
+
+- **SEC, CFTC, OFAC** — unchanged; remain the default tie-break order.
+- **Treasury family** — `fedreg/treasury.md`, **FinCEN** (`fincen.md`), IRS, FSOC, FATF, plus OCC, Fed, FDIC, NCUA, CFPB, FTC, DOJ/FBI, Exec, Federal Statutes (all live on `main`), as ingest hits warrant (final rules rank highest).
+- **State backlog** — surface merge-ready T1 drafts (open PRs #12–#19) for yes/no, and ≤1 new state draft/month from T2→T3 per the plan (no freeze); a state wins a day only if it is that day's top priority.
+- **Prune** (`.automation/prune/queue.md`) competes for the day's slot; it wins only if it outranks net-new law, or ships as a small additive fix in that day's PR.
+- **Loosen-gating prompt** — about every 4 weeks (or sooner if review lag exceeds the 72h SLA), the coordinator asks Gregory whether to loosen human-all, citing decision-log accuracy. The worker never loosens on its own.
+
+**First Phase 2 candidate:** FinCEN final rule on MEXC (FR 2026-22962, effective Dec 10) — verify against the Federal Register before drafting.
+
+Unchanged: human-all merges, ≤1 substantive PR/day, hard cap 3 serial drafts, 75% spend ceiling, experimental banner, Litigation Tracker never repatriated.
 
 ## Cost / pace
 
