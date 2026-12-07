@@ -13,16 +13,18 @@ Lookback: 14-day primary scoop (`2026-11-20`–`2026-12-04`) plus Phase 2 cross-
 
 ### 1. [FinCEN / Treasury Family] Final Order: Imposition of Special Measure Prohibiting the Transmittal of Funds Involving MEXC Global (`FR 2026-22962`, `91 FR 72420`)
 
-- Date: `2026-11-06` (FinCEN/Treasury announcements) / `2026-11-10` (FR publication) / **`2026-12-10` (effective date — 6 days away)**
+- Date: `2026-11-06` (FinCEN/Treasury announcements) / `2026-11-10` (FR publication) / originally `2026-12-10` effective / **amended `2026-12-04` → effective `2027-01-09`**
 - Target page: `fedreg/fincen.md`
 - Primary URLs:
   - https://www.federalregister.gov/documents/2026/11/10/2026-22962/imposition-of-special-measure-prohibiting-the-transmittal-of-funds-involving-mexc-global
   - https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22962.pdf
+  - https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf
+  - https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global
   - https://www.fincen.gov/news/news-releases/operation-economic-outcast-severs-mexc-globals-access-us-financial-system
   - https://home.treasury.gov/news/press-releases/sb0685/
-- Substance: Binding final order under Section 9714(a) of the Combating Russian Money Laundering Act (Pub. L. 116-283, amended by Pub. L. 117-81, `31 U.S.C. § 5318A note`) prohibiting covered U.S. financial institutions from engaging in any transmittal of funds (explicitly including CVC and Bitcoin) involving offshore MEXC Global entities, based on $16.7B in assessed illicit activity (Russian sanctions evasion via Garantex/Grinex/A7 Network/A7A5 stablecoin, Iran/IRGC/Al-Qassam Brigades, DPRK, and $1.99B cybercrime/ransomware). Expressly excludes U.S. MEXC affiliates/branches/offices and grants inbound CVC compliance discretion.
-- Tag: **AUTO-INCLUDE** (Final rule/order in Federal Register; Phase 2 gives final rules highest priority; held from Phase 1 on Nov. 20–Dec. 3 specifically for Phase 2; effective Dec. 10).
-- Disposition: **DAY'S WINNER — Ship (`fedreg/fincen.md`).**
+- Substance: Binding final order under Section 9714(a) of the Combating Russian Money Laundering Act (Pub. L. 116-283, amended by Pub. L. 117-81, `31 U.S.C. § 5318A note`) prohibiting covered U.S. financial institutions from engaging in any transmittal of funds (explicitly including CVC and Bitcoin) involving offshore MEXC Global entities, based on $16.7B in assessed illicit activity (Russian sanctions evasion via Garantex/Grinex/A7 Network/A7A5 stablecoin, Iran/IRGC/Al-Qassam Brigades, DPRK, and $1.99B cybercrime/ransomware). Expressly excludes U.S. MEXC affiliates/branches/offices and grants inbound CVC compliance discretion. Dec. 4, 2026 amendment extends only the effective date (to Jan. 9, 2027); all other provisions unchanged.
+- Tag: **AUTO-INCLUDE** (Final rule/order in Federal Register; Phase 2 gives final rules highest priority; held from Phase 1 on Nov. 20–Dec. 3 specifically for Phase 2; effective date now Jan. 9, 2027).
+- Disposition: **DAY'S WINNER — Ship (`fedreg/fincen.md`).** Pre-merge amend `2026-12-07` for effective-date extension.
 
 ### 2. [SEC] Proposed Rule: Adviser and Regulated Fund Custody Rules; Crypto Custody Rules (`FR 2026-20466`, `91 FR 63870`, Release Nos. `IA-7023`, `IC-36353`, `S7-2026-35`)
 
@@ -31,7 +33,7 @@ Lookback: 14-day primary scoop (`2026-11-20`–`2026-12-04`) plus Phase 2 cross-
 - Primary URL: https://www.federalregister.gov/documents/2026/10/06/2026-20466/adviser-and-regulated-fund-custody-rules-crypto-custody-rules
 - Substance: Economically significant (`RIN 3235-AN46`) proposed rulemaking creating new Investment Company Act custody rules and amending Advisers Act custody/recordkeeping rules and Form ADV / Form N-CEN for crypto assets and tokenized funds.
 - Tag: **EVALUATE (High-priority queued item) → HOLD for next SEC cycle.**
-- Why ranked #2 behind FinCEN MEXC: MEXC is a **binding Final Order** taking legal effect on Dec. 10, whereas `IA-7023` is a **Proposed Rule** (Phase 2 playbook: final rules rank highest). Additionally, `fedreg/sec.md` received yesterday's PR (#29), while `fedreg/fincen.md` has not been updated since February 2026. Keep `IA-7023` #1 in the SEC queue for the next cycle (around comment close Dec. 7).
+- Why ranked #2 behind FinCEN MEXC: MEXC is a **binding Final Order** (originally effective Dec. 10; amended Dec. 4 to effective Jan. 9, 2027), whereas `IA-7023` is a **Proposed Rule** (Phase 2 playbook: final rules rank highest). Additionally, `fedreg/sec.md` received yesterday's PR (#29), while `fedreg/fincen.md` has not been updated since February 2026. Keep `IA-7023` #1 in the SEC queue for the next cycle (around comment close Dec. 7).
 
 ### 3. [FinCEN] Proposed Rule: Special Measure Regarding United Bank Limited UAE (`FR 2026-24633`, `91 FR 79594`)
 

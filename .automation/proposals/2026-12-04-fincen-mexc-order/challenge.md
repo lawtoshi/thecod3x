@@ -2,14 +2,16 @@
 
 ## Claim under review
 
-Add a new Special Measures section and MEXC Global subsection to `fedreg/fincen.md` covering FinCEN's final order (`FR Doc. 2026-22962`, `91 Fed. Reg. 72420`, published `2026-11-10`, effective `2026-12-10`) under Section 9714(a) of the Combating Russian Money Laundering Act prohibiting covered U.S. financial institutions from engaging in transmittals of funds (including CVC and Bitcoin) involving offshore MEXC Global entities.
+Add a new Special Measures section and MEXC Global subsection to `fedreg/fincen.md` covering FinCEN's final order (`FR Doc. 2026-22962`, `91 Fed. Reg. 72420`, published `2026-11-10`, originally effective `2026-12-10`, amended `2026-12-04` to effective `2027-01-09`) under Section 9714(a) of the Combating Russian Money Laundering Act prohibiting covered U.S. financial institutions from engaging in transmittals of funds (including CVC and Bitcoin) involving offshore MEXC Global entities.
 
 ## Cite-verify
 
 | Source | Result |
 |--------|--------|
-| `https://www.federalregister.gov/api/v1/documents/2026-22962.json` & `body_html_url` | HTTP 200; full 59,875-char Order text extracted; `91 FR 72420`, effective `2026-12-10`, signed by Deputy Director Jimmy L. Kirby verified |
+| `https://www.federalregister.gov/api/v1/documents/2026-22962.json` & `body_html_url` | HTTP 200; full 59,875-char Order text extracted; `91 FR 72420`, originally effective `2026-12-10`, signed by Deputy Director Jimmy L. Kirby verified |
 | `https://www.govinfo.gov/content/pkg/FR-2026-11-10/pdf/2026-22962.pdf` | HTTP 200 verified |
+| `https://www.fincen.gov/sites/default/files/100/MEXC-9714-Extension-of-Effective-Date.pdf` | HTTP 200; Dec. 4, 2026 amended order extends effective date to `2027-01-09`; signed by Acting Director Jenna H. Casanova; all other Nov. 6, 2026 Order provisions unchanged |
+| `https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global` | HTTP 200; Dec. 4, 2026 release confirming 30-day extension to January 9, 2027 |
 | `https://www.fincen.gov/news/news-releases/operation-economic-outcast-severs-mexc-globals-access-us-financial-system` | HTTP 200; Nov. 6, 2026 release verified |
 | `https://home.treasury.gov/news/press-releases/sb0685/` | HTTP 200; Nov. 6, 2026 Treasury release verified |
 | `https://www.law.cornell.edu/uscode/text/31/5318A`, `5321`, `5322` | HTTP 200 verified |
@@ -25,4 +27,4 @@ Add a new Special Measures section and MEXC Global subsection to `fedreg/fincen.
 
 ## Arbiter disposition
 
-**ACCEPT** for today's single PR. Confidence: high (full Federal Register order text, govinfo PDF, FinCEN release, and Treasury `sb0685` verified).
+**ACCEPT** for today's single PR. Confidence: high (full Federal Register order text, govinfo PDF, FinCEN release, Treasury `sb0685`, and Dec. 4, 2026 effective-date amendment PDF + news release verified). Pre-merge follow-up (`2026-12-07`): treatise text and index updated so the operative effective date is **January 9, 2027**.
